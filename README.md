@@ -15,12 +15,10 @@ I build full-stack web apps and run them on Linux servers.
 
 ## About
 
-- 💼 Junior Software Engineer at **Savvy Techmart**, where I build, secure and run live web tools on Linux servers
+- 💼 Junior Software Engineer at **Savvy Techmart**, building, securing and running live web tools
 - 🎓 B.Sc. in Computer Science and Engineering, AIUB (2026), CGPA 3.62
-- 🛡️ On the side I run a small security lab: reading malware traffic in Wireshark and hunting through Splunk logs
+- 🛡️ On the side, a small security lab: Wireshark and Splunk
 - 🧭 I only claim what I can show
-
-## Stack
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,python,flask,fastapi,php,kotlin,mysql,sqlite,prisma,tailwind,docker,nginx,linux,git,wordpress&perline=10&theme=dark" alt="Tech stack"/>
@@ -28,93 +26,85 @@ I build full-stack web apps and run them on Linux servers.
 
 <img src="assets/divider.svg" width="100%"/>
 
-## Projects
+## Featured
 
-### Public repositories
+<div align="center">
+<img src="assets/projects/brandstore.jpg" width="100%" alt="BrandStore: a WooCommerce store product with a merchant dashboard and a mobile API"/><br/>
+<sub>Private repository · demo store: Pathik</sub>
+</div>
+
+<br/>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/Anindya8055/Huntbox">Huntbox</a></h4>
-Pulls Product Hunt launches, ranks them, and adds company domains and public contacts.<br/>
-<sub><code>FastAPI</code> · <code>GraphQL</code> · <code>SQLite</code></sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/projects/brandstore-android.jpg" width="100%" alt="BrandStore Android: the customer shopping app"/><br/>
+<sub>Private repository</sub>
 </td>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/Anindya8055/Google-Maps-Scraper-">LeadMap</a></h4>
-Google Maps lead finder with website checks (SSL, domain age) and 0–100 scoring.<br/>
-<sub><code>Next.js</code> · <code>Prisma</code> · <code>SQLite</code></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/Anindya8055/booking-scraper-rebuild">Booking Scraper</a></h4>
-Headless CLI that collects hotel, room and price data from Booking.com into grouped JSON.<br/>
-<sub><code>Python</code> · <code>Playwright</code></sub>
-</td>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/Anindya8055/frontend_trendora">Trendora Storefront</a></h4>
-Clothing storefront with sign-up, login and OTP pages, product grids and an admin dashboard (revenue, funnel, top categories).<br/>
-<sub><code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Zod</code></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/Anindya8055/Ai-Face-Shape-Detector">Face Shape Detector</a></h4>
-Computer-vision prototype with an honest accuracy write-up.<br/>
-<sub><code>FastAPI</code> · <code>MediaPipe</code> · <code>scikit-learn</code></sub>
-</td>
-<td width="50%" valign="top">
-<h4><a href="https://github.com/Anindya8055/soc-investigations">SOC Investigations</a></h4>
-Seven write-ups of real malware-traffic captures and a SIEM brute-force hunt, with evidence for every claim.<br/>
-<sub><code>Wireshark</code> · <code>Splunk</code> · <code>MITRE ATT&amp;CK</code></sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/projects/nomad.jpg" width="100%" alt="NOMAD: an e-commerce front end for a fictional backpack brand"/><br/>
+<sub>In progress · not on GitHub yet</sub>
 </td>
 </tr>
 </table>
 
-### Other builds <sub>(private repositories or in progress)</sub>
+<img src="assets/divider.svg" width="100%"/>
+
+## Open source
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h4>BrandStore</h4>
-A reusable WooCommerce store product: WordPress plugin and block theme, merchant dashboard, finance ledger and a customer mobile API. Demo store: Pathik. Tested on staging hosting and a physical Android phone.<br/>
-<sub><code>PHP</code> · <code>WordPress</code> · <code>WooCommerce</code></sub>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Anindya8055/Huntbox"><img src="assets/projects/huntbox.jpg" width="100%" alt="Huntbox: Product Hunt launches, ranked, with company domains and contacts"/></a><br/>
+<sub><a href="https://github.com/Anindya8055/Huntbox">View repository →</a></sub>
 </td>
-<td width="50%" valign="top">
-<h4>BrandStore Android</h4>
-Customer shopping app for BrandStore stores: browse, cart, checkout and order tracking, with no privileged keys inside the app. Builds, installs and runs; core flows tested on the emulator.<br/>
-<sub><code>Kotlin</code> · <code>Jetpack Compose</code></sub>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Anindya8055/Google-Maps-Scraper-"><img src="assets/projects/leadmap.jpg" width="100%" alt="LeadMap: a Google Maps lead finder"/></a><br/>
+<sub><a href="https://github.com/Anindya8055/Google-Maps-Scraper-">View repository →</a></sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h4>Jersey WhatsApp Bot</h4>
-Sales assistant for a jersey shop: checks stock and prices, runs ready-stock, own-design and bulk-custom order flows, and hands orders to the owner.<br/>
-<sub><code>Node.js</code> · <code>Baileys</code> · <code>PDFKit</code></sub>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Anindya8055/booking-scraper-rebuild"><img src="assets/projects/booking-scraper.jpg" width="100%" alt="Booking Scraper: Booking.com results as grouped JSON"/></a><br/>
+<sub><a href="https://github.com/Anindya8055/booking-scraper-rebuild">View repository →</a></sub>
 </td>
-<td width="50%" valign="top">
-<h4>Email Sender</h4>
-Local tool that sends emails from an Excel list over SMTP/IMAP or the Gmail API, sends one threaded follow-up if nobody replies, and tracks it all on a dashboard.<br/>
-<sub><code>Node.js</code> · <code>TypeScript</code> · <code>React</code> · <code>SQLite</code></sub>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Anindya8055/Ai-Face-Shape-Detector"><img src="assets/projects/face-shape.jpg" width="100%" alt="Face Shape Detector: face shape from facial geometry"/></a><br/>
+<sub><a href="https://github.com/Anindya8055/Ai-Face-Shape-Detector">View repository →</a></sub>
 </td>
 </tr>
+</table>
+
+<img src="assets/divider.svg" width="100%"/>
+
+## Side projects
+
+<table>
 <tr>
-<td width="50%" valign="top">
-<h4>NOMAD <sub>(in progress)</sub></h4>
-Experimental e-commerce portfolio project for a fictional backpack brand. Currently at the design-foundation stage.<br/>
-<sub><code>Next.js 16</code> · <code>React 19</code> · <code>Tailwind v4</code> · <code>Playwright</code></sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/projects/jersey-bot.jpg" width="100%" alt="Jersey WhatsApp Bot: a WhatsApp sales assistant for a jersey shop"/><br/>
+<sub>Private repository</sub>
 </td>
-<td width="50%" valign="top">
-<h4>Live web tools <sub>(Savvy Techmart)</sub></h4>
-Five public tools (image filter, converter, background remover, AI watermark remover, AI video summarizer) with secure uploads: content-based file checks, rate limiting, CSRF protection, CSP headers and auto-deleted uploads. Code is private by company policy.<br/>
-<sub><code>Python</code> · <code>Flask</code> · <code>Next.js</code> · <code>Nginx</code></sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/projects/email-sender.jpg" width="100%" alt="Email Sender: a local tool that sends emails and follows up once"/><br/>
+<sub>Private repository</sub>
 </td>
 </tr>
+</table>
+
+<img src="assets/divider.svg" width="100%"/>
+
+## At work
+
+<table>
 <tr>
-<td colspan="2" valign="top">
-<h4>Inventory &amp; Accounting System <sub>(client project)</sub></h4>
-Full inventory, sales, purchasing and bookkeeping system for a construction-materials business, with role-based access, session-cookie login, CSRF protection and an append-only audit log of every stock change. Code is private.<br/>
-<sub><code>Next.js</code> · <code>Express</code> · <code>Prisma</code> · <code>MySQL</code></sub>
+<td width="50%" align="center" valign="top">
+<img src="assets/projects/live-tools.jpg" width="100%" alt="Live web tools: five public tools with secure file uploads"/><br/>
+<sub>Savvy Techmart · code private by company policy</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/projects/inventory.jpg" width="100%" alt="Inventory and Accounting: stock, sales and books for a construction-materials shop"/><br/>
+<sub>Client project · code private</sub>
 </td>
 </tr>
 </table>
@@ -123,32 +113,19 @@ Full inventory, sales, purchasing and bookkeeping system for a construction-mate
 
 ## Security lab
 
-<details>
-<summary><b>Malware-traffic and SIEM investigations</b></summary>
-
-<br/>
-
-| Case | Threat | What I proved | Tools |
-|:--|:--|:--|:--|
-| [Easy As 123](https://github.com/Anindya8055/soc-investigations) | NetSupport RAT | C2 beaconing → host, user and full name via DHCP, Kerberos, SAMR | Wireshark |
-| [SSH Dictionary Attack](https://github.com/Anindya8055/soc-investigations) | Brute force | 948 failed logins from one IP, zero successes, mapped to T1110 | Splunk SPL |
-| [Natureforce](https://github.com/Anindya8055/soc-investigations) | CNCmachineRMS RAT | Malware over port 9000 → SHA-256 → VirusTotal confirmed | Wireshark, tshark |
-| [Kongtuke Rebuke](https://github.com/Anindya8055/soc-investigations) | ClickFix | No IOC given, hunted it down through DNS and TLS SNI | Wireshark |
-| [First to Last](https://github.com/Anindya8055/soc-investigations/blob/main/05-first-to-last.md) | FormBook | Six flagged IPs in one filter → C2 check-in host, user and full name | Wireshark |
-| [Lumma Stealer](https://github.com/Anindya8055/soc-investigations/blob/main/06-lumma-stealer.md) | Lumma Stealer | ~2 MB to a stealer's C2 → found the hidden domain via TLS SNI | Wireshark |
-| [It's a Trap!](https://github.com/Anindya8055/soc-investigations/blob/main/07-its-a-trap.md) | PowerShell lure | Cold start, no lead → fake Microsoft domains and PowerShell fingerprinting | Wireshark |
-
-</details>
+<div align="center">
+<a href="https://github.com/Anindya8055/soc-investigations"><img src="assets/projects/soc.jpg" width="100%" alt="SOC Investigations: seven malware-traffic and SIEM cases"/></a><br/>
+<sub><a href="https://github.com/Anindya8055/soc-investigations">Read the case files →</a></sub>
+</div>
 
 <img src="assets/divider.svg" width="100%"/>
 
 ## Right now
 
 - Building full-stack projects with Next.js, Node and Python
-- Working through security-lab cases and Splunk
 - Studying for ISC2 CC
 - **Open to** junior, full-stack and web developer roles, on-site in Dhaka or remote
 
 <div align="center">
-<sub>⚽ Off the keyboard: football (playing and watching) · movies and series</sub>
+<sub>⚽ Off the keyboard: football · movies and series</sub>
 </div>
