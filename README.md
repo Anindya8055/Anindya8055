@@ -100,7 +100,7 @@ I build full-stack web apps and run them on Linux servers.
 <tr>
 <td width="50%" align="center" valign="top">
 <img src="assets/projects/live-tools.jpg" width="100%" alt="Live web tools: five public tools with secure file uploads"/><br/>
-<sub>Savvy Techmart · code private by company policy</sub>
+<sub><a href="https://github.com/Anindya8055?tab=repositories">Code on GitHub →</a></sub>
 </td>
 <td width="50%" align="center" valign="top">
 <img src="assets/projects/inventory.jpg" width="100%" alt="Inventory and Accounting: stock, sales and books for a construction-materials shop"/><br/>
