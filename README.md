@@ -50,6 +50,60 @@ I build full-stack web apps and run them on Linux servers.
 
 <img src="assets/divider.svg" width="100%"/>
 
+## Interactive websites
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://anindya8055.github.io/ani-one-experience/"><img src="assets/projects/ani-one.jpg" width="100%" alt="ANI ONE"/></a><br/>
+<sub><b>ANI ONE</b> · <a href="https://anindya8055.github.io/ani-one-experience/">Live demo</a> · <a href="https://github.com/Anindya8055/ani-one-experience">Code</a></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://anindya8055.github.io/savvy-honey/"><img src="assets/projects/savvy-honey.jpg" width="100%" alt="Savvy Honey"/></a><br/>
+<sub><b>Savvy Honey</b> · <a href="https://anindya8055.github.io/savvy-honey/">Live demo</a> · <a href="https://github.com/Anindya8055/savvy-honey">Code</a></sub>
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%"/>
+
+## AI and image tools
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/projects/youtube.jpg" width="100%" alt="YouTube Video Summarizer"/><br/>
+<sub><b>YouTube Video Summarizer</b> · Live · private repository</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Anindya8055/background-remover"><img src="assets/projects/background-remover.jpg" width="100%" alt="Background Remover"/></a><br/>
+<sub><b>Background Remover</b> · <a href="https://github.com/Anindya8055/background-remover">Code →</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Anindya8055/ai-watermark-remover-public"><img src="assets/projects/ai-watermark-remover.jpg" width="100%" alt="Watermark Remover"/></a><br/>
+<sub><b>Watermark Remover</b> · <a href="https://github.com/Anindya8055/ai-watermark-remover-public">Code →</a></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Anindya8055/image-converter"><img src="assets/projects/image-converter.jpg" width="100%" alt="Image Converter"/></a><br/>
+<sub><b>Image Converter</b> · <a href="https://github.com/Anindya8055/image-converter">Code →</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Anindya8055/ai-video-detector"><img src="assets/projects/ai-video-detector.jpg" width="100%" alt="AI Video Detector"/></a><br/>
+<sub><b>AI Video Detector</b> · <a href="https://github.com/Anindya8055/ai-video-detector">Code →</a></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Anindya8055/ai-voice-detector"><img src="assets/projects/ai-voice-detector.jpg" width="100%" alt="AI Voice Detector"/></a><br/>
+<sub><b>AI Voice Detector</b> · <a href="https://github.com/Anindya8055/ai-voice-detector">Code →</a></sub>
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%"/>
+
 ## Open source
 
 <table>
@@ -94,20 +148,12 @@ I build full-stack web apps and run them on Linux servers.
 
 <img src="assets/divider.svg" width="100%"/>
 
-## At work
+## Client work
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<img src="assets/projects/live-tools.jpg" width="100%" alt="Live web tools: five public tools with secure file uploads"/><br/>
-<sub><a href="https://github.com/Anindya8055?tab=repositories">Code on GitHub →</a></sub>
-</td>
-<td width="50%" align="center" valign="top">
-<img src="assets/projects/inventory.jpg" width="100%" alt="Inventory and Accounting: stock, sales and books for a construction-materials shop"/><br/>
+<div align="center">
+<img src="assets/projects/inventory.jpg" width="70%" alt="Inventory and Accounting"/><br/>
 <sub>Client project · code private</sub>
-</td>
-</tr>
-</table>
+</div>
 
 <img src="assets/divider.svg" width="100%"/>
 
