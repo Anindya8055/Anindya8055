@@ -72,8 +72,8 @@ I build full-stack web apps and run them on Linux servers.
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="assets/projects/youtube.jpg" width="100%" alt="YouTube Video Summarizer"/><br/>
-<sub><b>YouTube Video Summarizer</b> · Live · private repository</sub>
+<a href="https://ytvideosummarizer.online/"><img src="assets/projects/youtube.jpg" width="100%" alt="YouTube Video Summarizer"/></a><br/>
+<sub><b>YouTube Video Summarizer</b> · <a href="https://ytvideosummarizer.online/">Live site</a> · private repository</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://github.com/Anindya8055/background-remover"><img src="assets/projects/background-remover.jpg" width="100%" alt="Background Remover"/></a><br/>
